@@ -1,0 +1,9 @@
+{
+  "name": "uci-options",
+  "version": "1.0.0",
+  "description": "Parse UCI option lines and build validated setoption commands for chess engines such as Stockfish.",
+  "main": "uci-options.js",
+  "scripts": { "test": "node --test", "demo": "node uci-options.js" },
+  "keywords": ["chess", "uci", "stockfish", "engine"],
+  "license": "MIT"
+}
